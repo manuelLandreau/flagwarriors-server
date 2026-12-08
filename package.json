@@ -19,11 +19,11 @@
     "nodemon": "^1.18.10",
     "socket.io": "^2.2.0"
   },
-  "devDependencies": {
-  },
+  "devDependencies": {},
   "buildpacks": [
     {
       "url": "https://github.com/heroku/heroku-buildpack-nodejs.git"
     }
-  ]
+  ],
+  "deprecated": "Moved to https://github.com/manuelLandreau/flagwarriors (apps/server)"
 }
